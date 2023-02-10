@@ -21,3 +21,5 @@
 * [Longman Dictionary of American English](https://drive.google.com/file/d/1xrb3FAUbeQq_GNcgfDDIF8smq1l3kRiY/view?usp=share_link)
 
 * [Longman Photo Dictionary of American English](https://drive.google.com/file/d/16LD5ITQj4Eq_MrxFyJlAuSRlrv5aZpZW/view?usp=share_link)
+
+* [The Cambridge Encyclopedia of the English Language](https://drive.google.com/file/d/1n8beW7KSYKcCFy2CyMx8McgS2Vqr2hHs/view?usp=share_link)
