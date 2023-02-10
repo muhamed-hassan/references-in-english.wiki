@@ -15,3 +15,5 @@
 * [The Tenses, the Aspects, and the Voices of the English Language](https://github.com/muhamed-hassan/references-in-english/files/10706920/The.Tenses.the.Aspects.and.the.Voices.of.the.English.Language.pdf)
 
 * [English Grammar Guide Practice Book](https://drive.google.com/file/d/15RARb7OZovOFQ19KIJVV36fz6dza-e22/view?usp=sharing)
+
+* [English Language Communication Skills](https://drive.google.com/file/d/1lkb4QooUWssvfcwtpGAUrC9T4hgitQtE/view?usp=share_link)
