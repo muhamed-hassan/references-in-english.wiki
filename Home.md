@@ -19,3 +19,5 @@
 * [English Language Communication Skills](https://drive.google.com/file/d/1lkb4QooUWssvfcwtpGAUrC9T4hgitQtE/view?usp=share_link)
 
 * [Longman Dictionary of American English](https://drive.google.com/file/d/1xrb3FAUbeQq_GNcgfDDIF8smq1l3kRiY/view?usp=share_link)
+
+* [Longman Photo Dictionary of American English](https://drive.google.com/file/d/16LD5ITQj4Eq_MrxFyJlAuSRlrv5aZpZW/view?usp=share_link)
