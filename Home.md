@@ -1,3 +1,5 @@
+![81Vr0-VQhOL](https://user-images.githubusercontent.com/17825804/219615997-3e0b9bbe-ea58-431a-abc2-1f6184a9f54e.jpg)
+
 # Theories:
 
 * What is [English language](https://en.wikipedia.org/wiki/English_language)?
