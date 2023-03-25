@@ -1,1 +1,1 @@
-Always keep [proper distance](https://en.wikipedia.org/wiki/Social_distancing) while talking to others to avoid such [shit 💩](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies).
+Always keep [proper 🛡 distance](https://en.wikipedia.org/wiki/Social_distancing) while talking to others to avoid such [shit 💩](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies).
