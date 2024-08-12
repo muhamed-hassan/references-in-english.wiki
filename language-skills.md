@@ -1,4 +1,4 @@
-![English-Language-Variants-in-Marketing-scaled](https://user-images.githubusercontent.com/17825804/221243351-711b0378-699f-4279-a0ea-fb7e13c034f5.jpg)
+![219615979-5fc83f18-8ad3-43f8-875e-25aecfd782b5](https://github.com/user-attachments/assets/afb6ff61-f79d-4f1a-8adb-510dad02991e)
 
 ***
 
