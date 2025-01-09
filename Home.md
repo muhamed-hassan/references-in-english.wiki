@@ -2,9 +2,11 @@
 
 # Theories:
 
-* What is [English language](https://en.wikipedia.org/wiki/English_language)?
+* What is [english language](https://en.wikipedia.org/wiki/English_language)?
 
 * [Linguistics](https://en.wikipedia.org/wiki/Linguistics)
+
+* What is [business english](https://en.wikipedia.org/wiki/Business_English)?
 
 ***
 
