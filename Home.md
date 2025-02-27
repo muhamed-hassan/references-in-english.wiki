@@ -39,3 +39,8 @@
 ***
 
 # [List of countries and territories where **English** is an `official language`](https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language)
+
+***
+***
+
+![a4f6fd3df4ed6b5a94f2f146bb95b39d](https://github.com/user-attachments/assets/b9eb2c60-d60d-43e8-aadb-c3a3b79c65c1)
