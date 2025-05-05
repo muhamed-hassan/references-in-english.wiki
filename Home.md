@@ -35,7 +35,7 @@
 
 ***
 
-[`Interactive Dictionary`](https://www.dictionary.com/)
+# [Interactive dictionary:](https://www.dictionary.com/)
 
 ***
 
