@@ -37,6 +37,8 @@
 
 # [Interactive dictionary:](https://www.dictionary.com/)
 
+![dictionary](https://github.com/user-attachments/assets/76bb786f-6940-42d1-9b76-2f1ed4798dac)
+
 ***
 
 ![what-is-google-translate](https://github.com/user-attachments/assets/39e9d4f0-e734-46dd-8e44-a4b31e8b387f)
