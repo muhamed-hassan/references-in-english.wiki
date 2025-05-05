@@ -39,6 +39,10 @@
 
 ***
 
+![what-is-google-translate](https://github.com/user-attachments/assets/39e9d4f0-e734-46dd-8e44-a4b31e8b387f)
+
+***
+
 # [List of countries and territories where **English** is an `official language`](https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language)
 
 ***
