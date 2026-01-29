@@ -1,6 +1,6 @@
 ![diclsk8-6cc325b2-e618-4cf9-b779-240a7f672948](https://github.com/user-attachments/assets/101d3251-c8f8-4cac-a273-03b51c86c8b8)
 
-Always keep [proper 🛡 distance](https://en.wikipedia.org/wiki/Social_distancing) while talking to others to avoid such [shit 💩](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies).
+Always keep [proper 🛡 distance](https://en.wikipedia.org/wiki/Social_distancing) while talking to others to avoid such [shit 💩](https://github.com/muhamed-hassan/safe_planet/wiki/unusual-vocabularies).
 
 ***
 ***
